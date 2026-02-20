@@ -1,0 +1,21 @@
+.solution-icon {
+    font-size: 32px;
+    color: #0f3f3a;
+    margin-bottom: 15px;
+}
+
+.solution-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.solution-card:hover {
+    transform: translateY(-8px);
+}
+
+.solution-card:hover .solution-icon {
+    color: #1c6b63;
+}

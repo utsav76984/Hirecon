@@ -1,0 +1,167 @@
+/*!
+*    ______ _       _   _
+*    |  ____| |     | | (_)
+*    | |__  | | __ _| |_ _  ___ ___  _ __
+*    |  __| | |/ _` | __| |/ __/ _ \| '_ \
+*    | |    | | (_| | |_| | (_| (_) | | | |
+*    |_|    |_|\__,_|\__|_|\___\___/|_| |_|
+*
+*         https://www.flaticon.com
+*/
+
+@font-face {
+font-family: "flaticon_hiredots";
+    src: url("flaticon_hirecon0582.woff2?4ab62e157af56e2207ff78734a1f4449") format("woff2"),
+url("flaticon_hirecon0582.woff?4ab62e157af56e2207ff78734a1f4449") format("woff"),
+url("flaticon_hirecon0582.eot?4ab62e157af56e2207ff78734a1f4449#iefix") format("embedded-opentype"),
+url("flaticon_hirecon0582.ttf?4ab62e157af56e2207ff78734a1f4449") format("truetype"),
+url("flaticon_hirecon0582.svg?4ab62e157af56e2207ff78734a1f4449#flaticon_hirecon") format("svg")
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_hiredots !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-human-resources-hired:before {
+    content: "\f101";
+}
+.flaticon-job-seeker:before {
+    content: "\f102";
+}
+.flaticon-phone:before {
+    content: "\f103";
+}
+.flaticon-verified:before {
+    content: "\f104";
+}
+.flaticon-rating:before {
+    content: "\f105";
+}
+.flaticon-job-seeker-1:before {
+    content: "\f106";
+}
+.flaticon-job-seeker-2:before {
+    content: "\f107";
+}
+.flaticon-strategy:before {
+    content: "\f108";
+}
+.flaticon-implement:before {
+    content: "\f109";
+}
+.flaticon-solution:before {
+    content: "\f10a";
+}
+.flaticon-customer-satisfaction:before {
+    content: "\f10b";
+}
+.flaticon-big-data-analytics:before {
+    content: "\f10c";
+}
+.flaticon-timeline:before {
+    content: "\f10d";
+}
+.flaticon-thought-leadership:before {
+    content: "\f10e";
+}
+.flaticon-consulting:before {
+    content: "\f10f";
+}
+.flaticon-experience:before {
+    content: "\f110";
+}
+.flaticon-workplace:before {
+    content: "\f111";
+}
+.flaticon-mitigation:before {
+    content: "\f112";
+}
+.flaticon-message:before {
+    content: "\f113";
+}
+.flaticon-check-mark:before {
+    content: "\f114";
+}
+.flaticon-investment:before {
+    content: "\f115";
+}
+.flaticon-database:before {
+    content: "\f116";
+}
+.flaticon-abstract:before {
+    content: "\f117";
+}
+.flaticon-abstract-1:before {
+    content: "\f118";
+}
+.flaticon-trophy:before {
+    content: "\f119";
+}
+.flaticon-inventor:before {
+    content: "\f11a";
+}
+.flaticon-working-hours:before {
+    content: "\f11b";
+}
+.flaticon-finance:before {
+    content: "\f11c";
+}
+.flaticon-job-creation:before {
+    content: "\f11d";
+}
+.flaticon-career:before {
+    content: "\f11e";
+}
+.flaticon-chip:before {
+    content: "\f11f";
+}
+.flaticon-salary:before {
+    content: "\f120";
+}
+.flaticon-public-health:before {
+    content: "\f121";
+}
+.flaticon-digital-marketing:before {
+    content: "\f122";
+}
+.flaticon-security:before {
+    content: "\f123";
+}
+.flaticon-job-search:before {
+    content: "\f124";
+}
+.flaticon-job:before {
+    content: "\f125";
+}
+.flaticon-experience-1:before {
+    content: "\f126";
+}
+.flaticon-money:before {
+    content: "\f127";
+}
+.flaticon-campaign:before {
+    content: "\f128";
+}
+.flaticon-technical-support:before {
+    content: "\f129";
+}
+.flaticon-good-heart:before {
+    content: "\f12a";
+}
+.flaticon-hiring:before {
+    content: "\f12b";
+}
+.flaticon-employee:before {
+    content: "\f12c";
+}
+.flaticon-business-presentation:before {
+    content: "\f12d";
+}
+
